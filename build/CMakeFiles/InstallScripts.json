@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/user/source/repos/Academic-Difference-1-semester/build/cmake_install.cmake",
+		"C:/Users/user/source/repos/Academic-Difference-1-semester/build/tasks/introduce/reverseSegmentsArray/tests/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

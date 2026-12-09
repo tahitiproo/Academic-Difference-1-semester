@@ -1,0 +1,10 @@
+C:/Users/user/source/repos/Academic-Difference-1-semester/build/CMakeFiles/introduce.dir
+C:/Users/user/source/repos/Academic-Difference-1-semester/build/CMakeFiles/Experimental.dir
+C:/Users/user/source/repos/Academic-Difference-1-semester/build/CMakeFiles/Nightly.dir
+C:/Users/user/source/repos/Academic-Difference-1-semester/build/CMakeFiles/Continuous.dir
+C:/Users/user/source/repos/Academic-Difference-1-semester/build/CMakeFiles/NightlyMemoryCheck.dir
+C:/Users/user/source/repos/Academic-Difference-1-semester/build/CMakeFiles/RUN_TESTS.dir
+C:/Users/user/source/repos/Academic-Difference-1-semester/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/user/source/repos/Academic-Difference-1-semester/build/CMakeFiles/ZERO_CHECK.dir
+C:/Users/user/source/repos/Academic-Difference-1-semester/build/tasks/introduce/reverseSegmentsArray/tests/CMakeFiles/array_tests.dir
+C:/Users/user/source/repos/Academic-Difference-1-semester/build/tasks/introduce/reverseSegmentsArray/tests/CMakeFiles/RUN_TESTS.dir
