@@ -25,9 +25,7 @@ jobs:
           version: '21'
           style: 'file'
           tidy-checks: '-cert-err34-c,-clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling,-clang-analyzer-optin.taint.TaintedAlloc,-clang-analyzer-security.insecureAPI.strcpy,-clang-analyzer-security.insecureAPI.bcmp'
-          ignore: '**/build/**,.github'
-          ignore-format: 'build|.github'
-          ignore-tidy: 'build|.github'
+          ignore: 'build/**,.github'
           extra-args: '-Itasks/introduce/reverseSegmentsArray'
           thread-comments: ${{ github.event_name == 'pull_request' && 'update' }}
 
