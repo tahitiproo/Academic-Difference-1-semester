@@ -1,6 +1,7 @@
-#include "../halfArray.h"
 #include "testHalfArray.h"
+#include "../halfArray.h"
 #include <stdio.h>
+
 
 int TestHalfArray(void) {
   int halfArrayResult = HalfArray();

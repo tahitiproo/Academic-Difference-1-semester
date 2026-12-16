@@ -1,6 +1,7 @@
-#include "../reverseArray.h"
 #include "testReverseArray.h"
+#include "../reverseArray.h"
 #include <stdio.h>
+
 
 #define TEST_VALUE_ZERO 0
 #define TEST_VALUE_ONE 1
