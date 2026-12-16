@@ -1,6 +1,6 @@
-#ifndef HALF_ARRAY_H
+п»ї#ifndef HALF_ARRAY_H
 #define HALF_ARRAY_H
-// функция считывает массив от пользователя и вызывает функцию ReverseArray()
+// С„СѓРЅРєС†РёСЏ СЃС‡РёС‚С‹РІР°РµС‚ РјР°СЃСЃРёРІ РѕС‚ РїРѕР»СЊР·РѕРІР°С‚РµР»СЏ Рё РІС‹Р·С‹РІР°РµС‚ С„СѓРЅРєС†РёСЋ ReverseArray()
 int HalfArray(void);
 
 #endif

@@ -1,14 +1,14 @@
-#include "reverseArray.h"
+п»ї#include "reverseArray.h"
 #include "swap.h"
 
 int ReverseArray(int *array, int firstSectionLength, int secondSectionLength) {
   for (int offset = 0;
        (firstSectionLength > 0) &&
-       (secondSectionLength > 0);) { // цикл сдвигает текущий элемент обмена,
-                                     // пока длина отрезков положительная
+       (secondSectionLength > 0);) { // С†РёРєР» СЃРґРІРёРіР°РµС‚ С‚РµРєСѓС‰РёР№ СЌР»РµРјРµРЅС‚ РѕР±РјРµРЅР°,
+                                     // РїРѕРєР° РґР»РёРЅР° РѕС‚СЂРµР·РєРѕРІ РїРѕР»РѕР¶РёС‚РµР»СЊРЅР°СЏ
     if (firstSectionLength ==
-        secondSectionLength) { // в данном ветвлении переворачиваем отрезки если
-                               // длина отрезков равна
+        secondSectionLength) { // РІ РґР°РЅРЅРѕРј РІРµС‚РІР»РµРЅРёРё РїРµСЂРµРІРѕСЂР°С‡РёРІР°РµРј РѕС‚СЂРµР·РєРё РµСЃР»Рё
+                               // РґР»РёРЅР° РѕС‚СЂРµР·РєРѕРІ СЂР°РІРЅР°
       for (int index = 0; index < firstSectionLength; index++) {
         Swap(&array[index + offset],
              &array[index + firstSectionLength + offset]);
@@ -16,8 +16,8 @@ int ReverseArray(int *array, int firstSectionLength, int secondSectionLength) {
       return 0;
     }
     if (firstSectionLength >
-        secondSectionLength) { // переворачиваем отрезки если первый больше
-                               // второго
+        secondSectionLength) { // РїРµСЂРµРІРѕСЂР°С‡РёРІР°РµРј РѕС‚СЂРµР·РєРё РµСЃР»Рё РїРµСЂРІС‹Р№ Р±РѕР»СЊС€Рµ
+                               // РІС‚РѕСЂРѕРіРѕ
       for (int index = 0; index < secondSectionLength; index++) {
         Swap(&array[index + offset],
              &array[index + firstSectionLength + offset]);
@@ -25,17 +25,17 @@ int ReverseArray(int *array, int firstSectionLength, int secondSectionLength) {
       firstSectionLength = firstSectionLength - secondSectionLength;
       offset += secondSectionLength;
     } else if (firstSectionLength <
-               secondSectionLength) { // переворот отрезков если второй больше
-                                      // первого
+               secondSectionLength) { // РїРµСЂРµРІРѕСЂРѕС‚ РѕС‚СЂРµР·РєРѕРІ РµСЃР»Рё РІС‚РѕСЂРѕР№ Р±РѕР»СЊС€Рµ
+                                      // РїРµСЂРІРѕРіРѕ
       for (int index = 0; index < firstSectionLength; index++) {
         Swap(&array[index + offset],
              &array[index + firstSectionLength + offset]);
       }
       secondSectionLength = secondSectionLength -
-                            firstSectionLength; // задача новой длины отрезки
-                                                // после offset`ого переворота
+                            firstSectionLength; // Р·Р°РґР°С‡Р° РЅРѕРІРѕР№ РґР»РёРЅС‹ РѕС‚СЂРµР·РєРё
+                                                // РїРѕСЃР»Рµ offset`РѕРіРѕ РїРµСЂРµРІРѕСЂРѕС‚Р°
       offset +=
-          firstSectionLength; // осуществляется сдвиг на длину первого отрезка
+          firstSectionLength; // РѕСЃСѓС‰РµСЃС‚РІР»СЏРµС‚СЃСЏ СЃРґРІРёРі РЅР° РґР»РёРЅСѓ РїРµСЂРІРѕРіРѕ РѕС‚СЂРµР·РєР°
     }
   }
   return 0;

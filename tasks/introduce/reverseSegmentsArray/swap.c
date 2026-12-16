@@ -1,4 +1,4 @@
-#include "swap.h"
+﻿#include "swap.h"
 
 void Swap(int *first, int *second) {
   *first = *first ^ *second;
