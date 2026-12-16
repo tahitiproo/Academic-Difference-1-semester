@@ -2,7 +2,6 @@
 #include "../halfArray.h"
 #include <stdio.h>
 
-
 int TestHalfArray(void) {
   int halfArrayResult = HalfArray();
   if (halfArrayResult == 0) {
