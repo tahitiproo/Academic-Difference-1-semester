@@ -1,6 +1,12 @@
 cmake_minimum_required(VERSION 3.10)
 project(reverseSegmentsArray C)
 
+if(MSVC)
+    add_compile_definitions(_CRT_SECURE_NO_WARNINGS) 
+endif()
+
+set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
+
 set(MAIN_DIR "tasks/introduce/reverseSegmentsArray")
 
 add_executable(introduce

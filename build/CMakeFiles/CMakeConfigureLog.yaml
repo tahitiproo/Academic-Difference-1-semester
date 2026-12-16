@@ -1309,8 +1309,8 @@ events:
     checks:
       - "Detecting C compiler ABI info"
     directories:
-      source: "C:/Users/user/source/repos/Academic-Difference-1-semester/build/CMakeFiles/CMakeScratch/TryCompile-5f64zh"
-      binary: "C:/Users/user/source/repos/Academic-Difference-1-semester/build/CMakeFiles/CMakeScratch/TryCompile-5f64zh"
+      source: "C:/Users/user/source/repos/Academic-Difference-1-semester/build/CMakeFiles/CMakeScratch/TryCompile-u45442"
+      binary: "C:/Users/user/source/repos/Academic-Difference-1-semester/build/CMakeFiles/CMakeScratch/TryCompile-u45442"
     cmakeVariables:
       CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
       CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
@@ -1319,32 +1319,32 @@ events:
       variable: "CMAKE_C_ABI_COMPILED"
       cached: false
       stdout: |
-        Change Dir: 'C:/Users/user/source/repos/Academic-Difference-1-semester/build/CMakeFiles/CMakeScratch/TryCompile-5f64zh'
+        Change Dir: 'C:/Users/user/source/repos/Academic-Difference-1-semester/build/CMakeFiles/CMakeScratch/TryCompile-u45442'
         
-        Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 C:/msys64/ucrt64/bin/mingw32-make.exe -f Makefile cmTC_83488/fast
-        C:/msys64/ucrt64/bin/mingw32-make.exe  -f CMakeFiles\\cmTC_83488.dir\\build.make CMakeFiles/cmTC_83488.dir/build
-        mingw32-make[1]: Entering directory 'C:/Users/user/source/repos/Academic-Difference-1-semester/build/CMakeFiles/CMakeScratch/TryCompile-5f64zh'
-        Building C object CMakeFiles/cmTC_83488.dir/CMakeCCompilerABI.c.obj
-        "C:\\Program Files\\CMake\\bin\\cmake.exe" -E cmake_cl_compile_depends --dep-file=CMakeFiles\\cmTC_83488.dir\\CMakeCCompilerABI.c.obj.d --working-dir=C:\\Users\\user\\source\\repos\\Academic-Difference-1-semester\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5f64zh --filter-prefix="╨Я╤А╨╕╨╝╨╡╤З╨░╨╜╨╕╨╡: ╨▓╨║╨╗╤О╤З╨╡╨╜╨╕╨╡ ╤Д╨░╨╣╨╗╨░:  " -- "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64\\cl.exe"  /nologo -D_MBCS  /DWIN32 /D_WINDOWS /W3  /MDd /Zi /Ob0 /Od /RTC1 /showIncludes /FoCMakeFiles\\cmTC_83488.dir\\CMakeCCompilerABI.c.obj /FdCMakeFiles\\cmTC_83488.dir/ /FS -c "C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCCompilerABI.c"
+        Run Build Command(s): "C:/Program Files/CMake/bin/cmake.exe" -E env VERBOSE=1 C:/msys64/ucrt64/bin/mingw32-make.exe -f Makefile cmTC_57327/fast
+        C:/msys64/ucrt64/bin/mingw32-make.exe  -f CMakeFiles\\cmTC_57327.dir\\build.make CMakeFiles/cmTC_57327.dir/build
+        mingw32-make[1]: Entering directory 'C:/Users/user/source/repos/Academic-Difference-1-semester/build/CMakeFiles/CMakeScratch/TryCompile-u45442'
+        Building C object CMakeFiles/cmTC_57327.dir/CMakeCCompilerABI.c.obj
+        "C:\\Program Files\\CMake\\bin\\cmake.exe" -E cmake_cl_compile_depends --dep-file=CMakeFiles\\cmTC_57327.dir\\CMakeCCompilerABI.c.obj.d --working-dir=C:\\Users\\user\\source\\repos\\Academic-Difference-1-semester\\build\\CMakeFiles\\CMakeScratch\\TryCompile-u45442 --filter-prefix="╨Я╤А╨╕╨╝╨╡╤З╨░╨╜╨╕╨╡: ╨▓╨║╨╗╤О╤З╨╡╨╜╨╕╨╡ ╤Д╨░╨╣╨╗╨░:  " -- "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64\\cl.exe"  /nologo -D_MBCS  /DWIN32 /D_WINDOWS /W3  /MDd /Zi /Ob0 /Od /RTC1 /showIncludes /FoCMakeFiles\\cmTC_57327.dir\\CMakeCCompilerABI.c.obj /FdCMakeFiles\\cmTC_57327.dir/ /FS -c "C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCCompilerABI.c"
         CMakeCCompilerABI.c
         ╨Я╤А╨╕╨╝╨╡╤З╨░╨╜╨╕╨╡: ╨▓╨║╨╗╤О╤З╨╡╨╜╨╕╨╡ ╤Д╨░╨╣╨╗╨░:  C:\\Program Files\\CMake\\share\\cmake-4.4\\Modules\\CMakeCompilerABI.h
-        Linking C executable cmTC_83488.exe
-        "C:\\Program Files\\CMake\\bin\\cmake.exe" -E cmake_link_script CMakeFiles\\cmTC_83488.dir\\link.txt --verbose=1
+        Linking C executable cmTC_57327.exe
+        "C:\\Program Files\\CMake\\bin\\cmake.exe" -E cmake_link_script CMakeFiles\\cmTC_57327.dir\\link.txt --verbose=1
         Visual Studio Incremental Link with embedded manifests
-        Create CMakeFiles\\cmTC_83488.dir/manifest.rc
-        Create empty: CMakeFiles\\cmTC_83488.dir/embed.manifest
+        Create CMakeFiles\\cmTC_57327.dir/manifest.rc
+        Create empty: CMakeFiles\\cmTC_57327.dir/embed.manifest
         RC Pass 1:
-        C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\x64\\rc.exe /fo CMakeFiles\\cmTC_83488.dir/manifest.res CMakeFiles\\cmTC_83488.dir/manifest.rc
+        C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\x64\\rc.exe /fo CMakeFiles\\cmTC_57327.dir/manifest.res CMakeFiles\\cmTC_57327.dir/manifest.rc
         LINK Pass 1:
-        C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64\\link.exe /nologo @CMakeFiles\\cmTC_83488.dir\\objects1.rsp /out:cmTC_83488.exe /implib:cmTC_83488.lib /pdb:C:\\Users\\user\\source\\repos\\Academic-Difference-1-semester\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5f64zh\\cmTC_83488.pdb /version:0.0 /machine:x64 /debug /INCREMENTAL /subsystem:console kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTFILE:CMakeFiles\\cmTC_83488.dir/intermediate.manifest CMakeFiles\\cmTC_83488.dir/manifest.res
+        C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64\\link.exe /nologo @CMakeFiles\\cmTC_57327.dir\\objects1.rsp /out:cmTC_57327.exe /implib:cmTC_57327.lib /pdb:C:\\Users\\user\\source\\repos\\Academic-Difference-1-semester\\build\\CMakeFiles\\CMakeScratch\\TryCompile-u45442\\cmTC_57327.pdb /version:0.0 /machine:x64 /debug /INCREMENTAL /subsystem:console kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTFILE:CMakeFiles\\cmTC_57327.dir/intermediate.manifest CMakeFiles\\cmTC_57327.dir/manifest.res
         MT:
-        C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\x64\\mt.exe /nologo /manifest CMakeFiles\\cmTC_83488.dir/intermediate.manifest /out:CMakeFiles\\cmTC_83488.dir/embed.manifest /notify_update
+        C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\x64\\mt.exe /nologo /manifest CMakeFiles\\cmTC_57327.dir/intermediate.manifest /out:CMakeFiles\\cmTC_57327.dir/embed.manifest /notify_update
         RC Pass 2:
-        C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\x64\\rc.exe /fo CMakeFiles\\cmTC_83488.dir/manifest.res CMakeFiles\\cmTC_83488.dir/manifest.rc
+        C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\x64\\rc.exe /fo CMakeFiles\\cmTC_57327.dir/manifest.res CMakeFiles\\cmTC_57327.dir/manifest.rc
         FINAL LINK:
-        C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64\\link.exe /nologo @CMakeFiles\\cmTC_83488.dir\\objects1.rsp /out:cmTC_83488.exe /implib:cmTC_83488.lib /pdb:C:\\Users\\user\\source\\repos\\Academic-Difference-1-semester\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5f64zh\\cmTC_83488.pdb /version:0.0 /machine:x64 /debug /INCREMENTAL /subsystem:console kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTFILE:CMakeFiles\\cmTC_83488.dir/intermediate.manifest CMakeFiles\\cmTC_83488.dir/manifest.res
-        "C:\\Program Files\\CMake\\bin\\cmake.exe" -E vs_link_exe --msvc-ver=1951 --intdir=CMakeFiles\\cmTC_83488.dir --rc="C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\x64\\rc.exe" --mt="C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\x64\\mt.exe" --manifests -- "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64\\link.exe" /nologo @CMakeFiles\\cmTC_83488.dir\\objects1.rsp  /out:cmTC_83488.exe /implib:cmTC_83488.lib /pdb:C:\\Users\\user\\source\\repos\\Academic-Difference-1-semester\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5f64zh\\cmTC_83488.pdb /version:0.0 /machine:x64  /debug /INCREMENTAL /subsystem:console  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib 
-        mingw32-make[1]: Leaving directory 'C:/Users/user/source/repos/Academic-Difference-1-semester/build/CMakeFiles/CMakeScratch/TryCompile-5f64zh'
+        C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64\\link.exe /nologo @CMakeFiles\\cmTC_57327.dir\\objects1.rsp /out:cmTC_57327.exe /implib:cmTC_57327.lib /pdb:C:\\Users\\user\\source\\repos\\Academic-Difference-1-semester\\build\\CMakeFiles\\CMakeScratch\\TryCompile-u45442\\cmTC_57327.pdb /version:0.0 /machine:x64 /debug /INCREMENTAL /subsystem:console kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTFILE:CMakeFiles\\cmTC_57327.dir/intermediate.manifest CMakeFiles\\cmTC_57327.dir/manifest.res
+        "C:\\Program Files\\CMake\\bin\\cmake.exe" -E vs_link_exe --msvc-ver=1951 --intdir=CMakeFiles\\cmTC_57327.dir --rc="C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\x64\\rc.exe" --mt="C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.26100.0\\x64\\mt.exe" --manifests -- "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64\\link.exe" /nologo @CMakeFiles\\cmTC_57327.dir\\objects1.rsp  /out:cmTC_57327.exe /implib:cmTC_57327.lib /pdb:C:\\Users\\user\\source\\repos\\Academic-Difference-1-semester\\build\\CMakeFiles\\CMakeScratch\\TryCompile-u45442\\cmTC_57327.pdb /version:0.0 /machine:x64  /debug /INCREMENTAL /subsystem:console  kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib 
+        mingw32-make[1]: Leaving directory 'C:/Users/user/source/repos/Academic-Difference-1-semester/build/CMakeFiles/CMakeScratch/TryCompile-u45442'
         
       exitCode: 0
   -
@@ -1357,7 +1357,7 @@ events:
       Parsed C implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
-        link line: [C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64\\link.exe /nologo @CMakeFiles\\cmTC_83488.dir\\objects1.rsp /out:cmTC_83488.exe /implib:cmTC_83488.lib /pdb:C:\\Users\\user\\source\\repos\\Academic-Difference-1-semester\\build\\CMakeFiles\\CMakeScratch\\TryCompile-5f64zh\\cmTC_83488.pdb /version:0.0 /machine:x64 /debug /INCREMENTAL /subsystem:console kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTFILE:CMakeFiles\\cmTC_83488.dir/intermediate.manifest CMakeFiles\\cmTC_83488.dir/manifest.res] ==> linker [C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64\\link.exe]
+        link line: [C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64\\link.exe /nologo @CMakeFiles\\cmTC_57327.dir\\objects1.rsp /out:cmTC_57327.exe /implib:cmTC_57327.lib /pdb:C:\\Users\\user\\source\\repos\\Academic-Difference-1-semester\\build\\CMakeFiles\\CMakeScratch\\TryCompile-u45442\\cmTC_57327.pdb /version:0.0 /machine:x64 /debug /INCREMENTAL /subsystem:console kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTFILE:CMakeFiles\\cmTC_57327.dir/intermediate.manifest CMakeFiles\\cmTC_57327.dir/manifest.res] ==> linker [C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64\\link.exe]
         linker tool for 'C': C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/link.exe 
         implicit libs: []
         implicit objs: []
