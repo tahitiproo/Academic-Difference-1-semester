@@ -7,14 +7,11 @@ endif()
 
 set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 
-set(MAIN_DIR "tasks/introduce/reverseSegmentsArray")
+set(MAIN_DIR "tasks/introduce/swap")
 
-add_executable(introduce
+add_executable(swap_demo
     ${MAIN_DIR}/introduce.c
-    ${MAIN_DIR}/halfArray.c
-    ${MAIN_DIR}/reverseArray.c
     ${MAIN_DIR}/swap.c
-    
 )
 
 include(CTest)
