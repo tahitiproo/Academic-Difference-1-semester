@@ -1,4 +1,6 @@
 ﻿#include "halfArray.h"
+#include "reverseArray.h"
+#include "swap.h"
 #include <locale.h>
 #include <stdlib.h>
 
