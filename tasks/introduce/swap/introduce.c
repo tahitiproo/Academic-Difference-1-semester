@@ -1,12 +1,13 @@
 #include <stdio.h>
 #include <locale.h>
-#include <windows.h>
-#include "swap.c"
+#include <stdlib.h>
+#include "swap.h"
 
 int main(void)
 {
-    SetConsoleOutputCP(1251);
-    SetConsoleCP(1251);
+    system("chcp 65001 > nul");
+
+    setlocale(LC_ALL, "");
     
     printf("¬ведите два целых числа через пробел: ");
     int firstInteger, secondInteger;

@@ -1,6 +1,4 @@
-﻿#include "testHalfArray.h"
-#include "testReverseArray.h"
-#include "testSwap.h"
+﻿#include "testSwap.h"
 #include <locale.h>
 #include <stdio.h>
 #include <stdlib.h>
@@ -13,8 +11,7 @@ int main(void) {
 
   printf("Tests running\n");
 
-  if ((TestSwap() != 0) || (TestReverseArray() != 0) ||
-      (TestHalfArray() != 0)) {
+  if (TestSwap() != 0) {
     return 1;
   }
 
