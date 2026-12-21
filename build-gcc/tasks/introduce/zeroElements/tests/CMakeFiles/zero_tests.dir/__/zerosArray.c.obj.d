@@ -1,5 +1,6 @@
 tasks/introduce/zeroElements/tests/CMakeFiles/zero_tests.dir/__/zerosArray.c.obj: \
  C:\Users\user\source\repos\Academic-Difference-1-semester\tasks\introduce\zeroElements\zerosArray.c \
+ C:\Users\user\source\repos\Academic-Difference-1-semester\tasks\introduce\zeroElements\zerosArray.h \
  C:/msys64/ucrt64/include/stdio.h \
  C:/msys64/ucrt64/include/corecrt_stdio_config.h \
  C:/msys64/ucrt64/include/corecrt.h C:/msys64/ucrt64/include/_mingw.h \
@@ -17,5 +18,4 @@ tasks/introduce/zeroElements/tests/CMakeFiles/zero_tests.dir/__/zerosArray.c.obj
  C:/msys64/ucrt64/include/sec_api/stdlib_s.h \
  C:/msys64/ucrt64/include/malloc.h \
  C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/mm_malloc.h \
- C:/msys64/ucrt64/include/errno.h \
- C:\Users\user\source\repos\Academic-Difference-1-semester\tasks\introduce\zeroElements\zerosArray.h
+ C:/msys64/ucrt64/include/errno.h

@@ -7,7 +7,7 @@
 #define SINGLE_ZERO_ARRAY_ZERO_COUNT 1
 #define EMPTY_ARRAY_ZERO_COUNT 0
 
-static int runCase(const char *name, const int *array, int elementCount,
+static int runCase(const char *name, int elementCount, const int *array,
                    int expectedCount) {
   int actualCount = CountZeros(array, elementCount);
   int passed;
@@ -16,14 +16,17 @@ static int runCase(const char *name, const int *array, int elementCount,
   } else {
     passed = 0;
   }
-  if (passed == 1) {
+  if (passed) {
     printf("%s: PASSED (expected %d, got %d)\n", name, expectedCount,
            actualCount);
   } else {
     printf("%s: FAILED (expected %d, got %d)\n", name, expectedCount,
            actualCount);
   }
-  return passed ? 0 : 1;
+  if (!passed) {
+    return 1;
+  }
+  return 0;
 }
 
 int main(void) {
@@ -35,17 +38,16 @@ int main(void) {
   const int noZeros[] = {1, -2, 5};
   const int oneZero[] = {0};
 
-  failures += runCase("Mixed array", mixed, sizeof(mixed) / sizeof(mixed[0]),
+  failures += runCase("Mixed array", sizeof(mixed) / sizeof(mixed[0]), mixed,
                       MIXED_ARRAY_ZERO_COUNT);
-  failures +=
-      runCase("All zeros", allZeros, sizeof(allZeros) / sizeof(allZeros[0]),
-              ALL_ZEROS_ARRAY_ZERO_COUNT);
-  failures += runCase("No zeros", noZeros, sizeof(noZeros) / sizeof(noZeros[0]),
-                      NO_ZEROS_ARRAY_ZERO_COUNT);
-  failures +=
-      runCase("Single zero", oneZero, sizeof(oneZero) / sizeof(oneZero[0]),
-              SINGLE_ZERO_ARRAY_ZERO_COUNT);
-  failures += runCase("Empty array", NULL, 0, EMPTY_ARRAY_ZERO_COUNT);
+  failures += runCase("All zeros",
+                      sizeof(allZeros) / sizeof(allZeros[0]), allZeros,
+                      ALL_ZEROS_ARRAY_ZERO_COUNT);
+  failures += runCase("No zeros", sizeof(noZeros) / sizeof(noZeros[0]),
+                      noZeros, NO_ZEROS_ARRAY_ZERO_COUNT);
+  failures += runCase("Single zero", sizeof(oneZero) / sizeof(oneZero[0]),
+                      oneZero, SINGLE_ZERO_ARRAY_ZERO_COUNT);
+  failures += runCase("Empty array", 0, NULL, EMPTY_ARRAY_ZERO_COUNT);
 
   if (failures != 0) {
     printf("%d tests FAILED\n", failures);

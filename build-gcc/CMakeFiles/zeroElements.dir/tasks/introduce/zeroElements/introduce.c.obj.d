@@ -1,5 +1,6 @@
 CMakeFiles/zeroElements.dir/tasks/introduce/zeroElements/introduce.c.obj: \
  C:\Users\user\source\repos\Academic-Difference-1-semester\tasks\introduce\zeroElements\introduce.c \
+ C:\Users\user\source\repos\Academic-Difference-1-semester\tasks\introduce\zeroElements\zerosArray.h \
  C:/msys64/ucrt64/include/locale.h C:/msys64/ucrt64/include/crtdefs.h \
  C:/msys64/ucrt64/include/corecrt.h C:/msys64/ucrt64/include/_mingw.h \
  C:/msys64/ucrt64/include/_mingw_mac.h \
@@ -12,5 +13,4 @@ CMakeFiles/zeroElements.dir/tasks/introduce/zeroElements/introduce.c.obj: \
  C:/msys64/ucrt64/include/sec_api/stdlib_s.h \
  C:/msys64/ucrt64/include/malloc.h \
  C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/mm_malloc.h \
- C:/msys64/ucrt64/include/errno.h \
- C:\Users\user\source\repos\Academic-Difference-1-semester\tasks\introduce\zeroElements\zerosArray.h
+ C:/msys64/ucrt64/include/errno.h
