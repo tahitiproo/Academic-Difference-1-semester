@@ -1,0 +1,26 @@
+[
+{
+  "directory": "C:/Users/user/source/repos/Academic-Difference-1-semester/build-gcc",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe    -o CMakeFiles\\zeroElements.dir\\tasks\\introduce\\zeroElements\\introduce.c.obj -c C:\\Users\\user\\source\\repos\\Academic-Difference-1-semester\\tasks\\introduce\\zeroElements\\introduce.c",
+  "file": "C:/Users/user/source/repos/Academic-Difference-1-semester/tasks/introduce/zeroElements/introduce.c",
+  "output": "CMakeFiles/zeroElements.dir/tasks/introduce/zeroElements/introduce.c.obj"
+},
+{
+  "directory": "C:/Users/user/source/repos/Academic-Difference-1-semester/build-gcc",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe    -o CMakeFiles\\zeroElements.dir\\tasks\\introduce\\zeroElements\\zerosArray.c.obj -c C:\\Users\\user\\source\\repos\\Academic-Difference-1-semester\\tasks\\introduce\\zeroElements\\zerosArray.c",
+  "file": "C:/Users/user/source/repos/Academic-Difference-1-semester/tasks/introduce/zeroElements/zerosArray.c",
+  "output": "CMakeFiles/zeroElements.dir/tasks/introduce/zeroElements/zerosArray.c.obj"
+},
+{
+  "directory": "C:/Users/user/source/repos/Academic-Difference-1-semester/build-gcc/tasks/introduce/zeroElements/tests",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe  @CMakeFiles\\zero_tests.dir\\includes_C.rsp  -o CMakeFiles\\zero_tests.dir\\test_main.c.obj -c C:\\Users\\user\\source\\repos\\Academic-Difference-1-semester\\tasks\\introduce\\zeroElements\\tests\\test_main.c",
+  "file": "C:/Users/user/source/repos/Academic-Difference-1-semester/tasks/introduce/zeroElements/tests/test_main.c",
+  "output": "tasks/introduce/zeroElements/tests/CMakeFiles/zero_tests.dir/test_main.c.obj"
+},
+{
+  "directory": "C:/Users/user/source/repos/Academic-Difference-1-semester/build-gcc/tasks/introduce/zeroElements/tests",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe  @CMakeFiles\\zero_tests.dir\\includes_C.rsp  -o CMakeFiles\\zero_tests.dir\\__\\zerosArray.c.obj -c C:\\Users\\user\\source\\repos\\Academic-Difference-1-semester\\tasks\\introduce\\zeroElements\\zerosArray.c",
+  "file": "C:/Users/user/source/repos/Academic-Difference-1-semester/tasks/introduce/zeroElements/zerosArray.c",
+  "output": "tasks/introduce/zeroElements/tests/CMakeFiles/zero_tests.dir/__/zerosArray.c.obj"
+}
+]
