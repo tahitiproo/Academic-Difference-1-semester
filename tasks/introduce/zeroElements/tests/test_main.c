@@ -40,11 +40,10 @@ int main(void) {
 
   failures += runCase("Mixed array", sizeof(mixed) / sizeof(mixed[0]), mixed,
                       MIXED_ARRAY_ZERO_COUNT);
-  failures += runCase("All zeros",
-                      sizeof(allZeros) / sizeof(allZeros[0]), allZeros,
-                      ALL_ZEROS_ARRAY_ZERO_COUNT);
-  failures += runCase("No zeros", sizeof(noZeros) / sizeof(noZeros[0]),
-                      noZeros, NO_ZEROS_ARRAY_ZERO_COUNT);
+  failures += runCase("All zeros", sizeof(allZeros) / sizeof(allZeros[0]),
+                      allZeros, ALL_ZEROS_ARRAY_ZERO_COUNT);
+  failures += runCase("No zeros", sizeof(noZeros) / sizeof(noZeros[0]), noZeros,
+                      NO_ZEROS_ARRAY_ZERO_COUNT);
   failures += runCase("Single zero", sizeof(oneZero) / sizeof(oneZero[0]),
                       oneZero, SINGLE_ZERO_ARRAY_ZERO_COUNT);
   failures += runCase("Empty array", 0, NULL, EMPTY_ARRAY_ZERO_COUNT);
