@@ -2,7 +2,6 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-
 int CountZeros(const int *array, int elementCount) {
   int zeroCount = 0;
   for (int index = 0; index < elementCount; index++) {
