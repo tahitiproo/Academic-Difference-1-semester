@@ -7,18 +7,15 @@ endif()
 
 set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 
-set(MAIN_DIR "tasks/introduce/reverseSegmentsArray")
+set(ZERO_DIR "tasks/introduce/zeroElements")
 
-add_executable(introduce
-    ${MAIN_DIR}/introduce.c
-    ${MAIN_DIR}/halfArray.c
-    ${MAIN_DIR}/reverseArray.c
-    ${MAIN_DIR}/swap.c
-    
+add_executable(zeroElements
+    ${ZERO_DIR}/introduce.c
+    ${ZERO_DIR}/zerosArray.c
 )
 
 include(CTest)
 
 if(BUILD_TESTING)
-    add_subdirectory(${MAIN_DIR}/tests)
+    add_subdirectory(${ZERO_DIR}/tests)
 endif()

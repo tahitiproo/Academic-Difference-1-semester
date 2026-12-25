@@ -25,7 +25,7 @@ jobs:
           version: '21'
           style: 'file'
           tidy-checks: '-cert-err34-c,-clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling,-clang-analyzer-optin.taint.TaintedAlloc,-clang-analyzer-security.insecureAPI.strcpy,-clang-analyzer-security.insecureAPI.bcmp'
-          ignore: 'build/**,.github'
+          ignore: 'build/**,build*/**,**/CMakeFiles/**,.github/**'
           extra-args: '-Itasks/introduce/reverseSegmentsArray'
           thread-comments: ${{ github.event_name == 'pull_request' && 'update' }}
 
@@ -33,5 +33,11 @@ jobs:
         if: steps.linter.outputs.checks-failed > 0
         run: exit 1
 
+      - name: Configure CMake
+        run: cmake -S . -B build -DBUILD_TESTING=ON
+
       - name: Build
-        run: make
+        run: cmake --build build --parallel
+
+      - name: Test
+        run: ctest --test-dir build --output-on-failure
